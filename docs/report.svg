@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 498" width="960" height="498" role="img" aria-label="What worktree-trash report prints: 4 of 7 worktrees can go, with size and last use; 3 stay, each with the reason">
+<title>What worktree-trash report prints: 4 of 7 worktrees can go, with size and last use; 3 stay, each with the reason</title>
+<rect x=".5" y=".5" width="959" height="497" rx="10" fill="#1b1f27" stroke="#6b7585"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14">
+<text x="22.0" y="34" textLength="193.2" fill="#ffffff" font-weight="bold">$ worktree-trash report</text>
+<text x="22.0" y="74" textLength="92.4" fill="#ffffff" font-weight="bold">~/code/shop</text>
+<text x="131.2" y="74" textLength="571.2" fill="#ffffff" font-weight="bold">(no remote: only work that is in the main branch counts as finished)</text>
+<text x="22.0" y="114" textLength="378.0" fill="#ffffff" font-weight="bold">4 of 7 worktrees can go, freeing about 6.1 GB</text>
+<text x="38.8" y="134" textLength="33.6" fill="#ffffff" font-weight="bold">name</text>
+<text x="190.0" y="134" textLength="33.6" fill="#ffffff" font-weight="bold">size</text>
+<text x="248.8" y="134" textLength="75.6" fill="#ffffff" font-weight="bold">last used</text>
+<text x="341.2" y="134" textLength="25.2" fill="#ffffff" font-weight="bold">why</text>
+<text x="38.8" y="154" textLength="100.8" fill="#d5dbe5">old-homepage</text>
+<text x="173.2" y="154" textLength="50.4" fill="#d5dbe5">2.1 GB</text>
+<text x="265.6" y="154" textLength="58.8" fill="#d5dbe5">60 days</text>
+<text x="341.2" y="154" textLength="67.2" fill="#d5dbe5">finished</text>
+<text x="38.8" y="174" textLength="84.0" fill="#d5dbe5">login-page</text>
+<text x="173.2" y="174" textLength="50.4" fill="#d5dbe5">1.7 GB</text>
+<text x="265.6" y="174" textLength="58.8" fill="#d5dbe5">41 days</text>
+<text x="341.2" y="174" textLength="67.2" fill="#d5dbe5">finished</text>
+<text x="38.8" y="194" textLength="67.2" fill="#d5dbe5">fix-typo</text>
+<text x="173.2" y="194" textLength="50.4" fill="#d5dbe5">1.4 GB</text>
+<text x="265.6" y="194" textLength="58.8" fill="#d5dbe5">35 days</text>
+<text x="341.2" y="194" textLength="67.2" fill="#d5dbe5">finished</text>
+<text x="38.8" y="214" textLength="75.6" fill="#d5dbe5">dark-mode</text>
+<text x="173.2" y="214" textLength="50.4" fill="#d5dbe5">0.9 GB</text>
+<text x="265.6" y="214" textLength="58.8" fill="#d5dbe5">12 days</text>
+<text x="341.2" y="214" textLength="67.2" fill="#d5dbe5">finished</text>
+<text x="22.0" y="254" textLength="218.4" fill="#ffffff" font-weight="bold">3 worktrees stay, because:</text>
+<text x="38.8" y="274" textLength="126.0" fill="#d5dbe5">uncommitted (2)</text>
+<text x="55.6" y="294" textLength="109.2" fill="#d5dbe5">unsaved-notes</text>
+<text x="240.4" y="294" textLength="50.4" fill="#d5dbe5">1.6 GB</text>
+<text x="332.8" y="294" textLength="58.8" fill="#d5dbe5">20 days</text>
+<text x="408.4" y="294" textLength="67.2" fill="#d5dbe5">notes.md</text>
+<text x="55.6" y="314" textLength="151.2" fill="#d5dbe5">half-done-checkout</text>
+<text x="240.4" y="314" textLength="50.4" fill="#d5dbe5">1.2 GB</text>
+<text x="341.2" y="314" textLength="50.4" fill="#d5dbe5">9 days</text>
+<text x="408.4" y="314" textLength="58.8" fill="#d5dbe5">app.txt</text>
+<text x="38.8" y="334" textLength="218.4" fill="#d5dbe5">ignored file only here (1)</text>
+<text x="55.6" y="354" textLength="92.4" fill="#d5dbe5">private-key</text>
+<text x="240.4" y="354" textLength="50.4" fill="#d5dbe5">2.3 GB</text>
+<text x="332.8" y="354" textLength="58.8" fill="#d5dbe5">18 days</text>
+<text x="408.4" y="354" textLength="84.0" fill="#d5dbe5">.env.local</text>
+<text x="22.0" y="394" textLength="915.6" fill="#d5dbe5">clean also empties 3 package folders in worktrees that stay and are not in use; a reinstall fills them again.</text>
+<text x="22.0" y="414" textLength="352.8" fill="#d5dbe5">To leave them as they are: --keep-packages</text>
+<text x="22.0" y="434" textLength="294.0" fill="#d5dbe5">checked in 0 s, nothing was changed</text>
+<text x="22.0" y="454" textLength="562.8" fill="#d5dbe5">Next, to remove them (it asks first, and each can be brought back):</text>
+<text x="38.8" y="474" textLength="168.0" fill="#d5dbe5">worktree-trash clean</text>
+</g>
+</svg>

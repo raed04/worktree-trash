@@ -1,0 +1,17 @@
+name: gitlab # the real gitlab.com and the real glab; the tests have only a stand-in
+on:
+  schedule: [{cron: "37 5 1 * *"}] # once a month
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: /home/linuxbrew/.linuxbrew/bin/brew install --quiet glab
+      - run: |
+          export PATH="$PATH:/home/linuxbrew/.linuxbrew/bin"
+          glab --version
+          python3 packaging/try_gitlab.py

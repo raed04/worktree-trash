@@ -1,0 +1,52 @@
+name: test
+on:
+  push: {branches: [main]}
+  pull_request:
+  schedule: [{cron: "17 5 * * 1"}] # every Monday: new versions of git, Python and the systems can break things too
+  workflow_dispatch: # by hand
+    inputs:
+      only: {description: "one system, such as macos-latest; empty = all", required: false}
+  workflow_call: # from release.yml
+permissions: {contents: read}
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        # Mac computers are scarce: one Python only, and not for each push to main (a tag is a push too).
+        os: ${{ inputs.only && fromJSON(format('["{0}"]', inputs.only)) || fromJSON(github.event_name == 'push' && github.ref_type != 'tag' && '["ubuntu-latest", "windows-latest"]' || '["ubuntu-latest", "windows-latest", "macos-latest"]') }}
+        python: ["3.12", "3.14"]
+        exclude: [{os: macos-latest, python: "3.12"}]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with: {python-version: "${{ matrix.python }}"}
+      - run: uv venv
+      - run: uv pip install .
+      - run: uv run --no-project python tests/run.py
+        env: {WORKTREE_TRASH_REAL_TIMER: "1", WORKTREE_TRASH_TEST_LIMIT: "400"}
+  lines: # how many lines the tests reach; the least share is in pyproject.toml
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with: {python-version: "3.14"}
+      - run: uv run --no-project --with "coverage>=7.13,<8" python tests/run.py --coverage
+        env: {WORKTREE_TRASH_TEST_LIMIT: "240"}
+  style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uvx ruff check
+      - run: uvx ruff format --check
+      - run: sh -n install.sh

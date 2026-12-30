@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 238" width="876" height="238" role="img" aria-label="The menu of worktree-trash: the lists Can go, Stays and Bring back; four finished worktrees are ticked, about 6.1 GB">
+<title>The menu of worktree-trash: the lists Can go, Stays and Bring back; four finished worktrees are ticked, about 6.1 GB</title>
+<rect x=".5" y=".5" width="875" height="237" rx="10" fill="#1b1f27" stroke="#6b7585"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14">
+<text x="22.0" y="34" textLength="117.6" fill="#ffffff" font-weight="bold">worktree-trash</text>
+<text x="164.8" y="34" textLength="210.0" fill="#ffffff" font-weight="bold">84.0 GB free on this disk</text>
+<text x="400.0" y="34" textLength="92.4" fill="#ffffff" font-weight="bold">~/code/shop</text>
+<rect x="22.0" y="39" width="117.6" height="20" fill="#d5dbe5"/>
+<text x="22.0" y="54" textLength="117.6" fill="#1b1f27" font-weight="bold">[1 Can go (4)]</text>
+<text x="156.4" y="54" textLength="92.4" fill="#d5dbe5">2 Stays (3)</text>
+<text x="274.0" y="54" textLength="134.4" fill="#d5dbe5">3 Bring back (0)</text>
+<text x="38.8" y="94" textLength="109.2" fill="#d5dbe5">[x] dark-mode</text>
+<text x="274.0" y="94" textLength="50.4" fill="#d5dbe5">0.9 GB</text>
+<text x="366.4" y="94" textLength="58.8" fill="#d5dbe5">12 days</text>
+<text x="442.0" y="94" textLength="159.6" fill="#d5dbe5">finished and merged</text>
+<rect x="22.0" y="99" width="831.6" height="20" fill="#d5dbe5"/>
+<text x="22.0" y="114" textLength="117.6" fill="#1b1f27">&gt; [x] fix-typo</text>
+<text x="274.0" y="114" textLength="50.4" fill="#1b1f27">1.4 GB</text>
+<text x="366.4" y="114" textLength="58.8" fill="#1b1f27">35 days</text>
+<text x="442.0" y="114" textLength="159.6" fill="#1b1f27">finished and merged</text>
+<text x="38.8" y="134" textLength="117.6" fill="#d5dbe5">[x] login-page</text>
+<text x="274.0" y="134" textLength="50.4" fill="#d5dbe5">1.7 GB</text>
+<text x="366.4" y="134" textLength="58.8" fill="#d5dbe5">41 days</text>
+<text x="442.0" y="134" textLength="159.6" fill="#d5dbe5">finished and merged</text>
+<text x="38.8" y="154" textLength="134.4" fill="#d5dbe5">[x] old-homepage</text>
+<text x="274.0" y="154" textLength="50.4" fill="#d5dbe5">2.1 GB</text>
+<text x="366.4" y="154" textLength="58.8" fill="#d5dbe5">60 days</text>
+<text x="442.0" y="154" textLength="159.6" fill="#d5dbe5">finished and merged</text>
+<rect x="22.0" y="179" width="201.6" height="20" fill="#0b5d1e"/>
+<text x="30.4" y="194" textLength="184.8" fill="#ffffff" font-weight="bold">4 ticked, about 6.1 GB</text>
+<text x="22.0" y="214" textLength="100.8" fill="#d5dbe5">up/down move</text>
+<text x="148.0" y="214" textLength="84.0" fill="#d5dbe5">space tick</text>
+<text x="257.2" y="214" textLength="100.8" fill="#d5dbe5">enter remove</text>
+<text x="383.2" y="214" textLength="134.4" fill="#d5dbe5">left/right lists</text>
+<text x="542.8" y="214" textLength="50.4" fill="#d5dbe5">s sort</text>
+<text x="618.4" y="214" textLength="67.2" fill="#d5dbe5">/ search</text>
+<text x="710.8" y="214" textLength="50.4" fill="#d5dbe5">? keys</text>
+<text x="786.4" y="214" textLength="50.4" fill="#d5dbe5">q quit</text>
+</g>
+</svg>

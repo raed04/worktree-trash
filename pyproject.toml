@@ -1,0 +1,53 @@
+[project]
+name = "worktree-trash"
+version = "0.1.0"
+description = "Git worktree cleanup with undo: remove stale worktrees left by Claude Code, Codex and Cursor, free disk space, and restore any of them"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = []
+keywords = ["git", "git-worktree", "worktree", "cleanup", "disk-space", "claude-code", "codex", "cursor", "undo", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.urls]
+Homepage = "https://github.com/raed04/worktree-trash"
+Changes = "https://github.com/raed04/worktree-trash/blob/main/CHANGELOG.md"
+Issues = "https://github.com/raed04/worktree-trash/issues"
+
+[project.scripts]
+worktree-trash = "worktree_trash.cli:start"
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["B008", "SIM102", "SIM115", "SIM117"]
+
+[tool.coverage.run]
+source_pkgs = ["worktree_trash"]
+parallel = true
+omit = ["*/windows.py"] # counted on Linux, where not one line of it can run; the tests on Windows do run it
+
+[tool.coverage.report]
+fail_under = 90
+precision = 1
+show_missing = true
+exclude_also = ["if __name__ == .__main__.:"]

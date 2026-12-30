@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 196" width="760" height="196" role="img" aria-label="793 worktrees in one project: 541 old ones put away, which freed 305 GB, and 252 kept">
+<title>793 worktrees in one project: 541 old ones put away, which freed 305 GB, and 252 kept</title>
+<rect x=".5" y=".5" width="759" height="195" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" fill="#1f1f1e">
+<text x="30" y="44" font-size="20" font-weight="600">793 worktrees in one project</text>
+<rect x="30" y="66" width="476" height="62" rx="3" fill="#1f6fd0"/>
+<rect x="508" y="66" width="222" height="62" rx="3" fill="#c9c8c3"/>
+<text x="46" y="106" font-size="26" font-weight="700" fill="#ffffff">541 put away</text>
+<text x="520" y="105" font-size="20" font-weight="700">252 kept</text>
+<text x="30" y="163" font-size="20"><tspan font-weight="700">305 GB freed.</tspan> Each one can come back.</text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+name: Something went wrong
+description: It crashed, or the answer was wrong
+body:
+  - type: textarea
+    attributes: {label: "What did you run and what happened?", description: "Please paste the text. Remove private names first."}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "What did you expect?"}
+  - type: input
+    attributes: {label: Versions, description: "worktree-trash --version, git --version, and your system"}
+    validations: {required: true}
